@@ -1,6 +1,6 @@
 # Website Plan
 
-Roadmap for updating https://ethanmur.github.io/ (Jekyll, Minimal Mistakes fork, hosted on GitHub Pages).
+Roadmap for updating https://ethanmurray.com/ (Jekyll, Minimal Mistakes fork, hosted on GitHub Pages).
 
 ## Guiding decisions
 - Stay on **GitHub Pages** for hosting. Revisit object storage (e.g. Cloudflare R2) only if files outgrow the repo.
@@ -19,13 +19,7 @@ Roadmap for updating https://ethanmur.github.io/ (Jekyll, Minimal Mistakes fork,
   - Put images in `images/` (and compress them; large files slow the site and bloat the repo).
 
 ## 2. Custom domain
-- Buy **ethanmurray.com** or **ethanmurrayweather.com** (both checked as candidates; ethanmurray.com is preferred for brevity).
-- Steps:
-  1. Buy the domain from a registrar (Cloudflare, Namecheap, Porkbun).
-  2. Add DNS records pointing to GitHub Pages (A records to GitHub's IPs, or a CNAME from `www` to `ethanmur.github.io`; check GitHub's docs for current values).
-  3. Set the custom domain under repo Settings -> Pages (creates a `CNAME` file) and enable "Enforce HTTPS".
-  4. Update `url:` in `_config.yml` to the new address.
-  5. Confirm the old `ethanmur.github.io` address redirects.
+Done: **ethanmurray.com**, registered with Cloudflare, DNS set to "DNS only" and pointing to GitHub Pages, HTTPS enforced. See the `CNAME` file.
 
 ## 3. Hosting
 - Remain on GitHub Pages (soft limits: ~1 GB repo, 100 MB per file).
@@ -51,8 +45,15 @@ Roadmap for updating https://ethanmur.github.io/ (Jekyll, Minimal Mistakes fork,
 - [ ] **Blog:** start a new post on historic southwest Colorado flooding.
   - Needs the `_posts/` folder and an auto-generated post list on `_pages/blog.md` (see section 4). Giscus comments can follow.
 - [ ] **Photography tab:** decide whether to remove it or add to it. It currently holds film camera notes and a Sand Dunes gallery. If kept, consider more galleries and a short intro; if removed, drop it from the nav and the About page text.
+- [x] **Navigation blurb:** add a short "navigating this website" blurb back at the bottom of the landing page. It was fine to leave off on desktop, but it will make the site more functional on mobile, where the nav is collapsed behind the menu button. Link to the main tabs (About, Current Research, Publications, CV, Blog Posts, Photography).
+
+- [ ] **Research page text:** update the "graduate work" wording for the new U. Miami / NOAA AOML role (starting next).
+- [ ] **Sidebar text clipping:** at some window widths the sidebar cuts off "U. Miami and NOAA AOML" and the email address. Check at a few widths and shorten or wrap the text.
+- [ ] **Publications PDFs:** decide per paper whether a PDF can be posted (check the publisher's policy); otherwise link the DOI and Google Scholar.
+- [ ] **Re-enable the RSS feed** when the first real blog post exists: delete `atom_feed: hide: true` in `_config.yml` (the feed was hidden because it was empty).
 
 ## Later / deferred
+- Live data portal on the landing page (tropical cyclone tracks, snowfall). Best started as a separate page or embedded viewer; see the hosting notes in section 3.
 - Interactive viewers (JavaScript charts, or chunked data such as Zarr/Parquet read straight from storage with no server).
 - Server-side or iframe-embedded apps, only if a post requires them.
 - Remaining cleanup:
@@ -65,3 +66,7 @@ Roadmap for updating https://ethanmur.github.io/ (Jekyll, Minimal Mistakes fork,
 - Gemfile simplified to `github-pages` + `webrick`.
 - Landing page: image mosaic, Playfair Display blurb, new headshot, updated sidebar (location, affiliation, email shown as text), gray page background, larger "Home" nav title with darker text and border.
 - About text moved to its own About tab.
+- Custom domain ethanmurray.com set up, with `url:` updated to match.
+- Landing page "Explore the site" links added; dead Sitemap link and empty Feed link removed from the footer.
+- Landing page: latest-news banner (edit `_data/news.yml`; the top entry shows), contact line with NOAA email, and cloud-photo tab icon plus link-preview image (`images/social-card.jpg`). The old icon files had been deleted, so the tab icon was previously missing.
+- Footer: template credit removed (the LICENSE file stays in the repo).

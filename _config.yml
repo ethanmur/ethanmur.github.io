@@ -12,7 +12,8 @@ title                    : "Ethan Murray"
 title_separator          : "-"
 name                     : "Ethan Murray"
 description              : "Atmospheric Scientist"
-url                      : https://ethanmur.github.io # the base hostname & protocol for your site
+og_image                 : "social-card.jpg" # in /images/; used for link previews (iMessage, Slack, etc.)
+url                      : https://ethanmurray.com # the base hostname & protocol for your site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ethanmur/ethanmur.github.io"
 
@@ -180,6 +181,11 @@ timezone: Etc/UTC # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
+# The blog is a hand-written page with no posts yet, so the feed would be empty.
+# Set to false (or delete) once real posts exist under _posts/.
+atom_feed:
+  hide: true
+
 plugins:
   - jekyll-feed
   - jekyll-gist

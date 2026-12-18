@@ -1,0 +1,10 @@
+# Newest first. The landing page banner shows only the top entry.
+# To announce something new (paper, blog post, talk), add an entry at the TOP:
+#   - date: 2026-01-15
+#     label: "New paper"        # short tag shown before the text
+#     text: "One sentence about it."
+#     url: https://...          # where "Read more" goes
+- date: 2025-10-29
+  label: "New article"
+  text: "I wrote an article for The Conversation on the track of Hurricane Melissa and other hurricanes from 2025."
+  url: https://theconversation.com/hurricane-melissa-turned-sharply-to-devastate-jamaica-how-forecasters-knew-where-it-was-headed-268183
