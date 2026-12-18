@@ -26,8 +26,5 @@ main:
   - title: "Blog Posts"
     url: /blog/
     
-  - title: "Photography"
-    url: /photography/
-
   # - title: "Guide"
   #   url: /markdown/

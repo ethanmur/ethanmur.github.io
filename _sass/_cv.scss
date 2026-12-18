@@ -1,0 +1,14 @@
+/* Embedded PDFs on the CV page. Phones that can't show an inline PDF fall
+   back to the "Open in new tab" link above each viewer. */
+.cv-embed {
+  display: block;
+  width: 100%;
+  height: 80vh;
+  min-height: 520px;
+  margin: 0.5em 0 1.5em;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  background: #fff;
+}
+
+.cv-embed--tall { height: 90vh; }

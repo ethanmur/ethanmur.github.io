@@ -110,9 +110,6 @@ collections:
   current-research:
     output: true
     permalink: /:collection/:path/
-  photography:
-    output: true
-    permalink: /:collection/:path/
 
 
 # These settings control how pages and collections are included in the site
@@ -156,15 +153,6 @@ defaults:
       share: true
       comment: true
 
-  # _photography
-  - scope:
-      path: ""
-      type: photography
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
 
 
 # Sass/SCSS

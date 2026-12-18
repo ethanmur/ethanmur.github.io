@@ -8,7 +8,8 @@ Roadmap for updating https://ethanmurray.com/ (Jekyll, Minimal Mistakes fork, ho
 - Keep the blog on this site (not Substack/Medium). Revisit if the audience grows.
 - Local preview before committing: `bundle exec jekyll serve --livereload`, then open http://localhost:4000
 
-## 1. Landing page update
+## 1. Landing page update (DONE)
+See the "Done" list at the bottom for what was built. The bullets below are the original plan.
 - Keep the left author sidebar for now.
 - Add larger banner images in the middle of the page.
 - Add a one or two sentence blurb about what I do beneath the images.
@@ -39,17 +40,16 @@ Done: **ethanmurray.com**, registered with Cloudflare, DNS set to "DNS only" and
   - Make the one-slide and four-slide overview decks visible on the page itself (embedded viewer or inline images), not just download links. Note: originally written as "home page"; confirm whether that means the Research tab or the landing page.
   - Update both decks first. They are about two years old (`files/ethan-murray-research-one-slide.pdf`, `files/ethan-murray-research-four-slides.pdf`).
   - Brainstorm other additions to the tab (e.g. project summaries, key figures, datasets or code links, field campaign photos, current/ongoing work).
-- [ ] **Publications tab:** add recent papers in CV format, newest to oldest, in full bibliography style.
+- [x] **Publications tab:** five papers cited with DOI links, split into first-author and co-author sections, plus the dissertation. Add new papers by editing `_pages/publications.html` and the top of `_data/news.yml`.
   - Currently the page loops over an empty `publications` collection. Options: add one entry per paper under `_publications/`, or write a single list in the page. A single list is simpler for a short publication record.
-- [ ] **CV tab:** replace with the latest resume and CV PDFs (`files/ethan-murray-resume.pdf`, `files/ethan-murray-cv.pdf`) and update the date labels on the links.
+- [ ] **CV tab:** layout done (Education first, PDFs embedded). Still to do: replace `files/ethan-murray-resume.pdf` and `files/ethan-murray-cv.pdf` with the latest versions and update the date labels in `_pages/cv.md`.
 - [ ] **Blog:** start a new post on historic southwest Colorado flooding.
   - Needs the `_posts/` folder and an auto-generated post list on `_pages/blog.md` (see section 4). Giscus comments can follow.
-- [ ] **Photography tab:** decide whether to remove it or add to it. It currently holds film camera notes and a Sand Dunes gallery. If kept, consider more galleries and a short intro; if removed, drop it from the nav and the About page text.
-- [x] **Navigation blurb:** add a short "navigating this website" blurb back at the bottom of the landing page. It was fine to leave off on desktop, but it will make the site more functional on mobile, where the nav is collapsed behind the menu button. Link to the main tabs (About, Current Research, Publications, CV, Blog Posts, Photography).
+- [x] **Navigation blurb:** add a short "navigating this website" blurb back at the bottom of the landing page. It was fine to leave off on desktop, but it will make the site more functional on mobile, where the nav is collapsed behind the menu button. Link to the main tabs (About, Current Research, Publications, CV, Blog Posts).
 
 - [ ] **Research page text:** update the "graduate work" wording for the new U. Miami / NOAA AOML role (starting next).
 - [ ] **Sidebar text clipping:** at some window widths the sidebar cuts off "U. Miami and NOAA AOML" and the email address. Check at a few widths and shorten or wrap the text.
-- [ ] **Publications PDFs:** decide per paper whether a PDF can be posted (check the publisher's policy); otherwise link the DOI and Google Scholar.
+- Decided: no PDFs hosted for papers, only DOI links (the publishers' policies were not confirmed).
 - [ ] **Re-enable the RSS feed** when the first real blog post exists: delete `atom_feed: hide: true` in `_config.yml` (the feed was hidden because it was empty).
 
 ## Later / deferred
@@ -70,3 +70,5 @@ Done: **ethanmurray.com**, registered with Cloudflare, DNS set to "DNS only" and
 - Landing page "Explore the site" links added; dead Sitemap link and empty Feed link removed from the footer.
 - Landing page: latest-news banner (edit `_data/news.yml`; the top entry shows), contact line with NOAA email, and cloud-photo tab icon plus link-preview image (`images/social-card.jpg`). The old icon files had been deleted, so the tab icon was previously missing.
 - Footer: template credit removed (the LICENSE file stays in the repo).
+- Photography tab removed (nav, landing link, config collection, `_photography/` and `images/sand-dunes/`; still recoverable from git history).
+- CV page: Education moved to the top; resume and CV PDFs embedded in the page.

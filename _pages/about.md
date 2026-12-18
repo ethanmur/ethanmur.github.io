@@ -32,7 +32,6 @@ author_profile: true
   <li><a href="/publications/">Publications</a>: papers and my PhD dissertation</li>
   <li><a href="/cv/">CV</a>: resume and CV (PDF)</li>
   <li><a href="/blog/">Blog Posts</a>: recent writing</li>
-  <li><a href="/photography/">Photography</a>: film and galleries</li>
 </ul>
 
 <p class="landing-contact">Contact: <a href="mailto:Ethan.Murray@noaa.gov">Ethan.Murray@noaa.gov</a></p>
