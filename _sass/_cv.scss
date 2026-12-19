@@ -12,3 +12,22 @@
 }
 
 .cv-embed--tall { height: 90vh; }
+
+// 16:9 slide decks (the research overview PDFs). Slightly taller than 16:9
+// so the PDF viewer's toolbar doesn't eat into the slide.
+.cv-embed--slide {
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 16 / 10;
+}
+
+// Photos on the Field Campaigns page
+.field-photo {
+  margin: 0.5em 0 1.5em;
+
+  img {
+    display: block;
+    width: 100%;
+    border-radius: $border-radius;
+  }
+}

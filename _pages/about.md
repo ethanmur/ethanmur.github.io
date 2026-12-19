@@ -28,10 +28,11 @@ author_profile: true
 
 <ul class="landing-links">
   <li><a href="/about/">About</a>: background and interests</li>
-  <li><a href="/current-research/">Research</a>: overviews of my graduate work</li>
-  <li><a href="/publications/">Publications</a>: papers and my PhD dissertation</li>
-  <li><a href="/cv/">CV</a>: resume and CV (PDF)</li>
   <li><a href="/blog/">Blog Posts</a>: recent writing</li>
+  <li><a href="/live-data/">Live Data</a>: tropical cyclone and precipitation plots (coming soon)</li>
+  <li><a href="/cv/">CV</a>: resume, CV, publications and dissertation</li>
+  <li><a href="/current-research/">Current Research</a>: overviews of my graduate work</li>
+  <li><a href="/field-campaigns/">Field Campaigns</a>: flights and deployments</li>
 </ul>
 
 <p class="landing-contact">Contact: <a href="mailto:Ethan.Murray@noaa.gov">Ethan.Murray@noaa.gov</a></p>

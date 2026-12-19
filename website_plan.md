@@ -40,7 +40,7 @@ Done: **ethanmurray.com**, registered with Cloudflare, DNS set to "DNS only" and
   - Make the one-slide and four-slide overview decks visible on the page itself (embedded viewer or inline images), not just download links. Note: originally written as "home page"; confirm whether that means the Research tab or the landing page.
   - Update both decks first. They are about two years old (`files/ethan-murray-research-one-slide.pdf`, `files/ethan-murray-research-four-slides.pdf`).
   - Brainstorm other additions to the tab (e.g. project summaries, key figures, datasets or code links, field campaign photos, current/ongoing work).
-- [x] **Publications tab:** five papers cited with DOI links, split into first-author and co-author sections, plus the dissertation. Add new papers by editing `_pages/publications.html` and the top of `_data/news.yml`.
+- [x] **Publications tab:** merged into the CV tab (below the resume viewer); `/publications/` redirects there. Add new papers by editing the Publications section of `_pages/cv.md` and the top of `_data/news.yml`.
   - Currently the page loops over an empty `publications` collection. Options: add one entry per paper under `_publications/`, or write a single list in the page. A single list is simpler for a short publication record.
 - [ ] **CV tab:** layout done (Education first, PDFs embedded). Still to do: replace `files/ethan-murray-resume.pdf` and `files/ethan-murray-cv.pdf` with the latest versions and update the date labels in `_pages/cv.md`.
 - [ ] **Blog:** start a new post on historic southwest Colorado flooding.
@@ -50,6 +50,15 @@ Done: **ethanmurray.com**, registered with Cloudflare, DNS set to "DNS only" and
 - [ ] **Research page text:** update the "graduate work" wording for the new U. Miami / NOAA AOML role (starting next).
 - [ ] **Sidebar text clipping:** at some window widths the sidebar cuts off "U. Miami and NOAA AOML" and the email address. Check at a few widths and shorten or wrap the text.
 - Decided: no PDFs hosted for papers, only DOI links (the publishers' policies were not confirmed).
+- [ ] **Field Campaigns tab:** first draft written from the CV (MAGPIE 2023, TORUS 2022, current APHEX work). Add personal stories, more photos and any other campaigns or flights.
+- [ ] **Research PDFs:** now embedded on the Research page; update both decks (about two years old) and replace the files in `files/`.
+- [ ] **Live Data tab:** placeholder page exists at `/live-data/` ("coming soon"). Pick a final name (candidates: Weather Now, Live Weather, Storm Watch) and build the plots. To hide it until ready, comment out its entry in `_data/navigation.yml`.
+- [ ] **Blog post: October-November 2026 Southwest Colorado floods** (two rain events, about Oct 21-23 and Oct 31-Nov 2; Pagosa Springs, Durango, San Juan River). Data plan:
+  - Gauges: GHCN-Daily, SNOTEL, CoCoRaHS, USGS streamflow (`dataretrieval`).
+  - Gridded precipitation: MRMS QPE, Stage IV, AORC, PRISM, IMERG.
+  - Atmosphere: ERA5 (total column water vapor, IVT, winds, heights), HRRR/GFS analyses via `herbie`, Grand Junction soundings for observed PWAT.
+  - Context: PWAT percentile versus a 1991-2020 ERA5 climatology, NOAA Atlas 14 return periods, comparison with the October 2025 Pagosa Springs flood.
+  - Figures: event rainfall map with gauge dots, hydrographs, PWAT/IVT time series, synoptic map, PWAT percentile.
 - [ ] **Re-enable the RSS feed** when the first real blog post exists: delete `atom_feed: hide: true` in `_config.yml` (the feed was hidden because it was empty).
 
 ## Later / deferred
@@ -72,3 +81,6 @@ Done: **ethanmurray.com**, registered with Cloudflare, DNS set to "DNS only" and
 - Footer: template credit removed (the LICENSE file stays in the repo).
 - Photography tab removed (nav, landing link, config collection, `_photography/` and `images/sand-dunes/`; still recoverable from git history).
 - CV page: Education moved to the top; resume and CV PDFs embedded in the page.
+- Background lightened slightly to `#f1f3f4` as a test (set in `_sass/_variables.scss` and the `theme-color` in `_includes/head/custom.html`).
+- Research slide decks embedded as viewers; Field Campaigns tab added and linked from the landing page.
+- Nav reordered (About, Blog Posts, Live Data, CV, Current Research, Field Campaigns); landing-page list matches; Publications merged into CV.

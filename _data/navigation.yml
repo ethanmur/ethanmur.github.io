@@ -8,23 +8,17 @@ main:
   - title: "About"
     url: /about/
 
-  - title: "Current Research"
-    url: /current-research/
+  - title: "Blog Posts"
+    url: /blog/
 
-  - title: "Publications"
-    url: /publications/
+  - title: "Live Data"
+    url: /live-data/
 
   - title: "CV"
     url: /cv/
 
-  # - title: "Talks"
-  #   url: /talks/    
+  - title: "Current Research"
+    url: /current-research/
 
-  # - title: "Teaching"
-  #   url: /teaching/    
-            
-  - title: "Blog Posts"
-    url: /blog/
-    
-  # - title: "Guide"
-  #   url: /markdown/
+  - title: "Field Campaigns"
+    url: /field-campaigns/
